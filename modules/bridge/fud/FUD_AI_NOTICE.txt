@@ -1,0 +1,12 @@
+Fud AI v9.6.0 (android-v9.6.0) is MIT licensed; upstream license is in
+assets/licenses/Fud-AI-MIT.txt in the APK. CumulativeEnergyBalance.kt adapts the pure cumulative
+deficit implementation from
+https://github.com/apoorvdarshan/fud-ai/blob/android-v9.6.0/android/app/src/main/java/com/apoorvdarshan/calorietracker/services/CumulativeEnergyBalance.kt
+and keeps its 7,700 kcal/kg conversion, dated maintenance overrides, and rule
+that days without positive logged intake are not counted. FudLedger calls this
+logic for both daily and weekly snapshots. The Java bridge also follows the
+upstream FoodEntry nutrition field names and emits DiaryExporter/DiaryImporter
+JSON format 1.7 from `export` when all three macros are known. Export refuses
+to invent missing macros. Fud's import format does not include body fat,
+activity, undo history, or deficit goals; those remain local to this ledger.
+There is no direct cross-app public data API.

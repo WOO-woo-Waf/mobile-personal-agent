@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "toolpkg_id": "com.personal.fatloss",
+  "version": "0.1.0",
+  "api_version": "1.0.0",
+  "main": "dist/main.js",
+  "display_name": {"zh": "减脂助手", "en": "Fat loss assistant"},
+  "description": {"zh": "连接安卓健康数据查看今日和一周记录、谨慎管理饮食数据，并保留晚餐热量试算。", "en": "View and manage Android health data with explicit meal logging safeguards and meal estimates."},
+  "enabled_by_default": false,
+  "subpackages": [
+    {
+      "id": "meal_preview",
+      "entry": "dist/tools.js",
+      "enabled_by_default": true,
+      "display_name": {"zh": "减脂助手 · 饮食与活动", "en": "Meals and activity"}
+    }
+  ],
+  "resources": [],
+  "workflow_templates": [],
+  "workspace_templates": []
+}

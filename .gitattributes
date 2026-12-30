@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.gz binary
+*.png binary
+*.jpg binary
+*.webp binary
+*.jar binary
+# An empty final TSV field is a tab delimiter, including ambiguous food aliases.
+*.tsv text eol=lf whitespace=-blank-at-eol

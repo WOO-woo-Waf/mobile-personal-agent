@@ -1,0 +1,27 @@
+轻盈 · 中式食物库与识图组件
+
+LightFood.java 和 recognition_image_prompt.txt 改编自轻食记 LightMemo v2.0.1。
+Copyright (C) 2026 Clicking and LightMemo contributors.
+https://github.com/Cclicking/lightmemo/tree/0af7fa51bb30ffeb02dbd9fa2c9221e96327b7df
+本版修改了识别提示词、标签解析、中文食物匹配、来源展示和克重换算。
+组件按 AGPL-3.0-only 分发，许可全文见同目录 AGPL-3.0.txt。
+对应源代码 https://github.com/WOO-woo-Waf/mobile-personal-agent/tree/v0.1.0
+
+衛生福利部食品藥物管理署 2026 食品營養成分資料集（2026-10-05 快照）
+https://data.gov.tw/dataset/8543
+此開放資料依政府資料開放授權條款 (Open Government Data License) 進行公眾釋出，使用者於遵守本條款各項規定之前提下，得利用之。
+政府資料開放授權條款第 1 版 https://data.gov.tw/license
+本项目采用 LightMemo 提取的每 100 克四项齐全样品，转换简体中文名称并补充别名。
+不表示原机关对本应用或食谱估算提供背书。样品状态和具体食物可能不同。
+
+米饭和馒头的能量参考广州市健康科普信息平台
+https://kepu.wjw.gz.gov.cn/home/jktt/content/mpost_4568.html
+这里只提供能量值，未推断该来源未列出的宏量营养素。
+
+中式菜肴为本项目配方估算。食材参考值来自美国农业部农业研究局 USDA
+FoodData Central SR Legacy（2018-04，CC0），经 LightMemo 的 FDC 子表取得。
+https://fdc.nal.usda.gov/download-datasets/
+配方按每 100 克成品中的食材克数加权，部分调料以相近食材近似。
+用油、含水量、具体做法与品牌会影响结果，请优先使用实物标签。
+chinese_foods.tsv 中 tfda、gz、recipe、ingredient 前缀分别标记样品、
+广州科普参考、配方估算及 USDA 单项食材。数据原有许可各自保留。
